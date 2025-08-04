@@ -1,0 +1,114 @@
+/* Fondo general con degradado */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+}
+
+/* Barra de navegación */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+.btn-descarga {
+  padding: 8px 16px;
+  border: 1px solid white;
+  border-radius: 6px;
+}
+
+/* Contenedor principal */
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.6);
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 1000px;
+}
+
+/* Sección de texto */
+.texto {
+  flex: 1 1 60%;
+  padding: 20px;
+  min-width: 280px;
+}
+
+.texto h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.texto p {
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* Enlaces */
+.texto a {
+  color: #ffd700;
+  text-decoration: underline;
+}
+
+.texto a:hover {
+  color: #ffffff;
+}
+
+/* Imagen decorativa */
+.imagen {
+  flex: 1 1 35%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  min-width: 250px;
+}
+
+.imagen img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+/* Responsivo para pantallas pequeñas */
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .imagen,
+  .texto {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+}
